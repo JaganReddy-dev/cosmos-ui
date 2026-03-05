@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --font-sans: "Open Sans", sans-serif;
+    --animate-shine: shine 1s ease-in-out 3 forwards;
+    --color-dark-bg: #121212;
+}
+
+@layer base {
+    body {
+        font-family: "Open Sans", sans-serif;
+    }
+}
+
+@keyframes shine {
+    0% {
+        background-position: 100% center;
+    }
+
+    100% {
+        background-position: -100% center;
+        opacity: 0;
+    }
+}
+
+@utility shine-overlay {
+    background: linear-gradient(120deg,
+            transparent 30%,
+            rgba(147, 197, 253, 0.7) 50%,
+            transparent 70%);
+    background-size: 200% 100%;
+}
+
+@utility shine-overlay-dark {
+    background: linear-gradient(120deg,
+            transparent 30%,
+            rgba(255, 255, 255, 0.5) 50%,
+            transparent 70%);
+    background-size: 200% 100%;
+}
+
+@utility btn-base {
+    @apply p-2 cursor-pointer font-medium text-base rounded-full;
+}
+
+@utility btn-colors {
+    @apply text-black dark:text-white hover:bg-gray-300 dark:hover:bg-blue-400 transition-all ease-in-out duration-200;
+}
