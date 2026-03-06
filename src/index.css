@@ -11,6 +11,7 @@
 @layer base {
     body {
         font-family: "Open Sans", sans-serif;
+        @apply bg-white dark:bg-dark-bg text-black dark:text-white;
     }
 }
 
@@ -46,5 +47,14 @@
 }
 
 @utility btn-colors {
-    @apply text-black dark:text-white hover:bg-gray-300 dark:hover:bg-blue-400 transition-all ease-in-out duration-200;
+    @apply text-black dark:text-white hover:bg-mist-400 dark:hover:bg-blue-400 transition-all ease-in-out duration-200;
+}
+
+@utility screen {
+    @apply flex w-screen h-screen
+}
+
+@utility dot-grid {
+    background-image: radial-gradient(circle, rgba(37, 99, 235, 0.2) 1px, transparent 1px);
+    background-size: 24px 24px;
 }

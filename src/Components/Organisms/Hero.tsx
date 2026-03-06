@@ -208,9 +208,11 @@ const Hero = () => {
           </Link>
 
           {/* Ghost */}
-          <button className="cursor-pointer rounded-full border border-blue-200 px-8 py-3 text-sm font-semibold tracking-wide text-blue-700 transition-all duration-300 hover:scale-105 hover:border-blue-400 hover:bg-blue-50 active:scale-95 dark:border-blue-400/25 dark:text-blue-200/85 dark:hover:border-blue-400/50 dark:hover:bg-blue-400/10">
-            View on GitHub
-          </button>
+          <Link to="https://github.com/JaganReddy-dev/cosmos-ui">
+            <button className="cursor-pointer rounded-full border border-blue-200 px-8 py-3 text-sm font-semibold tracking-wide text-blue-700 transition-all duration-300 hover:scale-105 hover:border-blue-400 hover:bg-blue-50 active:scale-95 dark:border-blue-400/25 dark:text-blue-200/85 dark:hover:border-blue-400/50 dark:hover:bg-blue-400/10">
+              View on GitHub
+            </button>
+          </Link>
         </div>
 
         {/* Stats */}
